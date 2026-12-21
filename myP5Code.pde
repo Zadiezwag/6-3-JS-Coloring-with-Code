@@ -24,10 +24,24 @@ void draw(){
 
   // The snowman
    fill(255,255,255)
-  ellipse(200, 300, 150, 150);
+  ellipse(200, 290, 150, 137);
   ellipse(200, 200, 100, 100);
-  noFill();
-  arc(223,170,65,65, radians(217),radians(407))
+
+   fill(255,255,255)
+  arc(220,170,70,70, radians(215),radians(400));
+
+  //buttons
+   fill(0,0,0,)
+  ellipse(200, 225, 15, 15);
+  ellipse(200, 270, 15, 15);
+  ellipse(200, 310, 15, 15);
+
+  //eyes
+  ellipse(215,155,10,10);
+  ellipse(235,172,10,10);
+
+  
+
   
 
 }
